@@ -1,0 +1,10 @@
+{
+  "name": "ClearMed",
+  "description": "Hospital bill clarity, itemized charge verification, medical terminology decoding, reference price comparison, and insurance claim estimation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
